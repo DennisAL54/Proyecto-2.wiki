@@ -2,7 +2,7 @@
  
 
                                        Bryan Barquero Barrantes - 2016131817
-                                        Dennis Jiménez Campos - 2017108007                                                  
+                                        Dennis Jiménez Campos - 2017108007                     
                                       Gabriel González Houdelath - 2017136865
                                          Rubén Salas Ramírez - 2017164846
                                         
