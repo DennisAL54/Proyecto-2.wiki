@@ -13,7 +13,7 @@ lado derecho
 | style="border-bottom:3px solid grey;" | abajo en el medio
 |-
 | colspan="3" align="center" |
-{| border="0"
+| border="0"
 |+''Una tabla en otra tabla''
 |-
 | align="center" width="150px" | [[Image:Wikipedia.png]]
@@ -21,5 +21,5 @@ lado derecho
 |-
 | align="center" colspan="2" style="border-top:1px solid red; border-right:1px solid red; border-bottom:2px solid red; border-left:1px solid red;" |
 Dos logos de Wikipedia
-|}
-|}
+|
+|
