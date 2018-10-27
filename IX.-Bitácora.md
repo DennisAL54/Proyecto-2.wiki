@@ -1,4 +1,4 @@
-{| style="width:400px; height:200px" border="1"
+| style="width:400px; height:200px" border="1"
 |- 
 | abc
 | def
@@ -11,4 +11,4 @@
 | stu
 | vwx
 | yz
-|}
+|
