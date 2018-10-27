@@ -1,4 +1,4 @@
-| 
+| style="width:400px; height:200px" border="1"
 |- 
 | Jueves 4 de octubre
 | def
