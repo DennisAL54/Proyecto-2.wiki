@@ -1,2 +1,2 @@
-{| parámetros 
-|}
+| parámetros 
+|
