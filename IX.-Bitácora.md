@@ -1,14 +1,25 @@
-| style="width:400px; height:200px" border="1"
-|- 
-| abc
-| def
-| ghi
-|- style="height:100px" 
-| jkl
-| style="width:200px" |mno
-| pqr
+| border="1" cellpadding="5" cellspacing="0" align="center"
+|+'''Una tabla ejemplo'''
 |-
-| stu
-| vwx
-| yz
-|
+! style="background:#efefef;" | Primer encabezado
+! colspan="2" style="background:#ffdead;" | Segundo encabezado
+|-
+| arriba a la izquierda
+|  
+| rowspan=2 style="border-bottom:3px solid grey;" valign="top" |
+lado derecho
+|-
+| style="border-bottom:3px solid grey;" | abajo a la izquierda
+| style="border-bottom:3px solid grey;" | abajo en el medio
+|-
+| colspan="3" align="center" |
+{| border="0"
+|+''Una tabla en otra tabla''
+|-
+| align="center" width="150px" | [[Image:Wikipedia.png]]
+| align="center" width="150px" | [[Image:Wikipedia.png]]
+|-
+| align="center" colspan="2" style="border-top:1px solid red; border-right:1px solid red; border-bottom:2px solid red; border-left:1px solid red;" |
+Dos logos de Wikipedia
+|}
+|}
