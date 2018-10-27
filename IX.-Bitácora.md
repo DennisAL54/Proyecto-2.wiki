@@ -1,25 +1,8 @@
-| border="1" cellpadding="5" cellspacing="0" align="center"
-|+'''Una tabla ejemplo'''
-|-
-! style="background:#efefef;" | Primer encabezado
-! colspan="2" style="background:#ffdead;" | Segundo encabezado
-|-
-| arriba a la izquierda
-|  
-| rowspan=2 style="border-bottom:3px solid grey;" valign="top" |
-lado derecho
-|-
-| style="border-bottom:3px solid grey;" | abajo a la izquierda
-| style="border-bottom:3px solid grey;" | abajo en el medio
-|-
-| colspan="3" align="center" |
-| border="0"
-|+''Una tabla en otra tabla''
-|-
-| align="center" width="150px" | [[Image:Wikipedia.png]]
-| align="center" width="150px" | [[Image:Wikipedia.png]]
-|-
-| align="center" colspan="2" style="border-top:1px solid red; border-right:1px solid red; border-bottom:2px solid red; border-left:1px solid red;" |
-Dos logos de Wikipedia
-|
+| align=right border=1
+| Celda 1, fila 1 
+|rowspan=2| Celda 2, fila 1 (y 2) 
+| Celda 3, fila 1 
+|- 
+| Celda 1, fila 2 
+| Celda 3, fila 2 
 |
