@@ -1,5 +1,14 @@
-{| 
-| Celda 1, Fila 1 || Celda 2, Fila 1 
+{| style="width:400px; height:200px" border="1"
 |- 
-| Celda 1, Fila 2 || Celda 2, Fila 2 
+| abc
+| def
+| ghi
+|- style="height:100px" 
+| jkl
+| style="width:200px" |mno
+| pqr
+|-
+| stu
+| vwx
+| yz
 |}
