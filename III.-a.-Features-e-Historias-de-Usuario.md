@@ -5,7 +5,6 @@ III. a. Features e Historias de Usuario
 Para llevar a cabo el trabajo que debemos hacer, decidimos dividir el conjunto de tareas a realizar en features que consideramos que la versión final de la aplicación debe poseer, estos features a su vez están divididos en iteraciones y van ordenados en cuanto al valor que tienen para la aplicación y la frecuencia con la que serán utilizados:
 
 * El jugador maneja un grifo que quiere moverse en cualquier dirección a través de toda la pantalla.
-* El jugador maneja un grifo que quiere moverse en cualquier dirección a través de toda la pantalla.
 * El jugador quiere escupir fuego para atacar a los dragones.
 * Los enemigos quieren aparecer inicialmente en una oleada desordenada.
 * Los dragones quieren lanzar fuego hacia la izquierda para derribar al caballero
