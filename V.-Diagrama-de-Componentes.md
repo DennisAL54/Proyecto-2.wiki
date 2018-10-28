@@ -1,1 +1,1 @@
--
+![](https://github.com/DennisAL54/Proyecto-2/blob/master/src/GameofSorts/Diagrama%20de%20componentes%20Proyecto%20II.jpg)
