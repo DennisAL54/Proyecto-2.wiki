@@ -1,1 +1,10 @@
--
+1. Los enemigos quieren aparecer inicialmente en una oleada desordenada.
+
+![](https://github.com/DennisAL54/Proyecto-2/blob/master/src/GameofSorts/Secuencia%201.jpg)
+
+
+2. El juego avanza de nivel para incluir más dragones en cada oleada.
+
+3. Los dragones desean cambiar de alineación cada vez que un miembro de la oleada es derribado.
+
+4. El jugador quiere ver, en tiempo real, un árbol B con los dragones contenidos en la oleada.
