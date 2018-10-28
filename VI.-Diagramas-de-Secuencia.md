@@ -9,4 +9,8 @@
 
 3. Los dragones desean cambiar de alineación cada vez que un miembro de la oleada es derribado.
 
+![](https://github.com/DennisAL54/Proyecto-2/blob/master/src/GameofSorts/Secuencia%203.jpg)
+
 4. El jugador quiere ver, en tiempo real, un árbol B con los dragones contenidos en la oleada.
+
+![](https://github.com/DennisAL54/Proyecto-2/blob/master/src/GameofSorts/Secuencia%204.jpg)
