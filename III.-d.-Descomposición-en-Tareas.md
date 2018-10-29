@@ -1,11 +1,17 @@
 * El jugador maneja un grifo que quiere moverse en cualquier dirección a través de toda la pantalla.
-  * i
+  * Se creará la clase grifo, está será la utilizada por el jugador.
+  * Se creará una interfaz donde este podrá moverse para arriba, abajo y hacia los lados.
 * El jugador quiere escupir fuego para atacar a los dragones.
-  * i
+  * En pantalla se creará y mostrará un proyectil que saldrá del dragón.
+  * Se verificará cuando este impacte a los dragones.
 * Los enemigos quieren aparecer inicialmente en una oleada desordenada.
-  * i
+  * Se crearán automáticamente los enemigos en una clase crearOleadaDragones.
+  * Sus atributos se generarán aleatoriamente en el creador.
+  * Los dragones se guardarán en una lista enlazada.
+  * En la interfaz, los dragones aparecerán empezando con 10 unidades y aumentando 20% cada oleada.
 * Los dragones quieren lanzar fuego hacia la izquierda para derribar al caballero.
-  * i
+  * De los dragones también se crearán y mostrarán proyectiles saliendo de ellos.
+  * Se verificará cuando impacte al dragón mientras su vida decrece.
 * Los dragones quieren moverse hacia el jugador para matarlo.
   * i
 * El jugador quiere evitar que los dragones lo esquiven para no perder la partida.
