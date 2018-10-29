@@ -31,8 +31,11 @@
   * Se crearán las estructuras de datos de arboles necesarios para ordenar los dragones también.
 * El juego quiere reiniciar la alineación por Selection Sort cuando se llega a la última.
   * Al pasar por todos los ordenamientos posibles, se reiniciará el orden de ordenamiento al primero que se utilizó.
-
 * El jugador quiere ver, en tiempo real, un árbol B con los dragones contenidos en la oleada.
-  * i
-* El servidor quiere generar y ordenar la oleadas para recibir y retornarlo como XML.
-  * i
+  * Se creará la estructura de datos de un árbol b para contener a la oleada actual también.
+  * Se ordenará de una manera específica según uno de sus atributos.
+  * Se mostrará en todo momento en la interfaz en el espacio designado, a la derecha, con las demás características del juego.
+* El servidor quiere generar y ordenar la oleada para recibir y retornarlo como XML.
+  * Cuando se envía el mensaje que la oleada está lista para ser reordenada, se creará un archivo XML con esta para ser enviada al servidor.
+  * El servidor se encargará de verificar cual ordenamiento es el siguiente.
+  * Se ordenará la oleada con los métodos previamente creados y el servidor enviará de vuelta un XML para que se muestre en pantalla el cambio de alineación.
