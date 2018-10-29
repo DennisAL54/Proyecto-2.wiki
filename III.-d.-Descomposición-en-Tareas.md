@@ -18,15 +18,20 @@
 * El jugador quiere evitar que los dragones lo esquiven para no perder la partida.
   * Se verificará la posición de los dragones con respecto la del grifo, si llega al otro costado de donde salen, el jugador pierde la partida.
   * Se creará un mensaje de finalizado.
-
 * El jugador desea darle click a los dragones para conocer las características de cada uno.
-  * i
+  * Se creará un eventHandler para el click en los dragones.
+  * Se creará un espacio al costado derecho de la pantalla donde se podrá ver información del juego.
+  * Se mostrarán todos sus atributos en el espacio designado después del click. 
 * El juego avanza de nivel para incluir más dragones en cada oleada.
-  * i
+  * Se verificará cuando todos los dragones de la oleada actual sean derribados.
+  * Al verificarse, una nueva oleada será creada con la clase creadorOleadaDragones con un 20% más de dragones que la oleada anterior.
 * Los dragones desean cambiar de alineación cada vez que un miembro de la oleada es derribado.
-  * i
+  * Al ya haberse verificado cuando se derriba un dragón, se enviará un mensaje que está listo para ordenar.
+  * Se creará un método diferente para cada algoritmo de ordenamiento necesario.
+  * Se crearán las estructuras de datos de arboles necesarios para ordenar los dragones también.
 * El juego quiere reiniciar la alineación por Selection Sort cuando se llega a la última.
-  * i
+  * Al pasar por todos los ordenamientos posibles, se reiniciará el orden de ordenamiento al primero que se utilizó.
+
 * El jugador quiere ver, en tiempo real, un árbol B con los dragones contenidos en la oleada.
   * i
 * El servidor quiere generar y ordenar la oleadas para recibir y retornarlo como XML.
