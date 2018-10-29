@@ -13,9 +13,12 @@
   * De los dragones también se crearán y mostrarán proyectiles saliendo de ellos.
   * Se verificará cuando impacte al dragón mientras su vida decrece.
 * Los dragones quieren moverse hacia el jugador para matarlo.
-  * i
+  * Los dragones avanzarán hacia la izquierda con cierta velocidad.
+  * No se desacomodarán de las oleadas ordenadas.
 * El jugador quiere evitar que los dragones lo esquiven para no perder la partida.
-  * i
+  * Se verificará la posición de los dragones con respecto la del grifo, si llega al otro costado de donde salen, el jugador pierde la partida.
+  * Se creará un mensaje de finalizado.
+
 * El jugador desea darle click a los dragones para conocer las características de cada uno.
   * i
 * El juego avanza de nivel para incluir más dragones en cada oleada.
