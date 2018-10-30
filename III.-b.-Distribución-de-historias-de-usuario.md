@@ -1,4 +1,4 @@
-III. b. Distribución de Historias de Usuario
+
 
 * El jugador maneja un grifo que quiere moverse en cualquier dirección a través de toda la pantalla. 
   * Criticalidad (Valor): Alta
