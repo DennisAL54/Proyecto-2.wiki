@@ -1,1 +1,1 @@
-*
+![](https://github.com/DennisAL54/Proyecto-2/blob/master/src/GameofSorts/images/Bit%C3%A1cora.jpg)
