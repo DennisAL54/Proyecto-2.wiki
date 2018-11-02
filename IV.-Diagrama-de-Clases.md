@@ -1,1 +1,1 @@
-![](https://github.com/DennisAL54/Proyecto-2/blob/master/GS/images/Diagrama%20de%20clases.ucls)
+![]https://github.com/DennisAL54/Proyecto-2/blob/master/GS/images/Diagrama%20de%20Clases.jpg
