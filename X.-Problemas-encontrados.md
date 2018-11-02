@@ -8,4 +8,6 @@ A continuación se presentan los problemas que fueron encontrados durante el des
 
 * Adaptar algoritmos de ordenamiento originalmente diseñados para el manejo de Arrays fue un problema, ya que para adaptar los métodos de ordenamiento a listas enlazadas se debía considerar que los dragones en si no fueran alterados.
 
-* El método de ordenamiento QuickSort fue especialmente difícil de implementar, debido a que, si bien es bastante eficiente, su implementacion es mas compleja que los otros métodos utilizados.
+* El método de ordenamiento QuickSort fue especialmente difícil de implementar, debido a que, si bien es bastante eficiente, su implementación es mas compleja que los otros métodos utilizados.
+
+* No fue posible implementar un método para darle click a un dragón y ver en una esquina sus características, debido a que, no se consiguió la forma de comunicar donde se daba el click con la imagen deseada. En una esquina se muestra las características del Dragon que está a la cabeza. 
