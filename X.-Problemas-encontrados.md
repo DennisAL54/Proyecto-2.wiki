@@ -7,3 +7,5 @@ A continuación se presentan los problemas que fueron encontrados durante el des
 * La implementación de la interfaz y conectarla con el servidor fue uno de los mayores problemas, ya que fue difícil que se mostraran tanto los dragones como su ordenamiento a la hora de eliminar a alguno de estos.
 
 * Adaptar algoritmos de ordenamiento originalmente diseñados para el manejo de Arrays fue un problema, ya que para adaptar los métodos de ordenamiento a listas enlazadas se debía considerar que los dragones en si no fueran alterados.
+
+* El método de ordenamiento QuickSort fue especialmente difícil de implementar, debido a que, si bien es bastante eficiente, su implementacion es mas compleja que los otros métodos utilizados.
